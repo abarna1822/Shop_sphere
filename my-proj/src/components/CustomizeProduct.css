@@ -1,0 +1,131 @@
+.container {
+  margin-top: 40px;
+  max-width: 500px;
+}
+.product-preview {
+  position: relative;
+  min-height: 400px;
+  background-color: #f4f4f4;
+  border: 2px solid #dee2e6;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.product-preview:hover {
+  background-color: #e9ecef;
+}
+ 
+/* Draggable custom text */
+.custom-text {
+  position: absolute;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #333;
+  user-select: none;
+  cursor: move;
+  padding: 5px 10px;
+  border-radius: 5px;
+  white-space: nowrap;
+  transition: transform 0.2s ease;
+}
+
+/* Draggable custom image */
+.custom-image {
+  position: absolute;
+  max-width: 200px;
+  max-height: 200px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  user-select: none;
+  cursor: move;
+  transition: transform 0.2s ease;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+input[type="text"].form-control {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"].form-control:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Color picker */
+input[type="color"].form-control {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+input[type="color"].form-control:hover {
+  transform: scale(1.1);
+}
+
+/* File upload input */
+input[type="file"].form-control {
+  padding: 8px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+}
+
+/* Add to cart button */
+.btn-block {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: #fff;
+  transition: background-color 0.3s ease;
+}
+
+.btn-block:hover {
+  background-color: #0056b3;
+}
+
+/* Product image */
+img.img-fluid {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+/* Hover effect on draggable elements */
+.custom-text:hover, .custom-image:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive styling */
+@media (max-width: 768px) {
+  .product-preview {
+    min-height: 300px;
+  }
+
+  .custom-text {
+    font-size: 22px;
+  }
+
+  .custom-image {
+    max-width: 160px;
+    max-height: 160px;
+  }
+}
